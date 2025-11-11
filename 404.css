@@ -1,0 +1,12 @@
+:root{ --bg:#05080f; --text:#e9eefc; --brand:#64d3ff; --line:#1a274a; }
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:16px/1.6 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0;
+  position:sticky;top:0;background:rgba(5,8,15,.6);backdrop-filter:blur(8px);z-index:10;border-bottom:1px solid var(--line)}
+.brand{font-weight:800} .brand span{color:var(--brand)}
+.nav nav a{margin-left:16px;color:#9db0d0} .nav nav a:hover{color:#fff}
+.four04{display:grid;place-items:center;min-height:70vh;text-align:center}
+.four04 h1{font-size:96px;margin:12px 0;color:var(--brand);text-shadow:0 0 30px #64d3ff55}
+.btn{display:inline-block;background:var(--brand);color:#04121e;padding:10px 16px;border-radius:12px;font-weight:700}
